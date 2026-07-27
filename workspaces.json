@@ -1,0 +1,10 @@
+{
+    "Default": {
+        "system_prompt": "",
+        "pinned_files": []
+    },
+    "agentstore": {
+        "system_prompt": "this sis abut agents works\n",
+        "pinned_files": []
+    }
+}

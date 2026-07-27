@@ -1,0 +1,49 @@
+# Agent Market Place — Git Ignore
+# Prevents database files, logs, secrets, and Python artifacts from being committed.
+
+# ── Database & Persistent State ──────────────────────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+config.json
+
+# ── Log Files ─────────────────────────────────────────────────────────────────
+*.log
+*.out.log
+*.err.log
+server.out.log
+server.err.log
+streamlit.out.log
+streamlit.err.log
+
+# ── Python Artifacts ──────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+
+# ── Virtual Environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ── OS & IDE Artifacts ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ── Secrets & Environment ─────────────────────────────────────────────────────
+.env
+.env.local
+*.pem
+*.key
+config.json

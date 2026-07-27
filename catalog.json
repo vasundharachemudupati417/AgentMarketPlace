@@ -1,0 +1,126 @@
+{
+  "categories": [
+    {
+      "name": "General Assistants",
+      "models": [
+        {
+          "tag": "llama3.2:1b",
+          "name": "Llama 3.2 (1B)",
+          "description": "Meta's highly optimized lightweight model. Extremely fast and great for general tasks on basic hardware.",
+          "size": "1.3 GB"
+        },
+        {
+          "tag": "llama3.2:3b",
+          "name": "Llama 3.2 (3B)",
+          "description": "Meta's incredibly capable 3B model. Outstanding balance of speed and reasoning for most local machines.",
+          "size": "2.0 GB"
+        },
+        {
+          "tag": "llama3.1:8b",
+          "name": "Llama 3.1 (8B)",
+          "description": "Meta's flagship 8B model. State-of-the-art reasoning, logic, and general knowledge. Requires 8GB+ RAM.",
+          "size": "4.7 GB"
+        },
+        {
+          "tag": "qwen2.5:1.5b",
+          "name": "Qwen 2.5 (1.5B)",
+          "description": "Alibaba's powerful tiny model. Punches way above its weight class in logic and speed.",
+          "size": "1.1 GB"
+        },
+        {
+          "tag": "qwen2.5:7b",
+          "name": "Qwen 2.5 (7B)",
+          "description": "Alibaba's flagship 7B model. Rivals or beats Llama 3.1 in many benchmarks.",
+          "size": "4.5 GB"
+        },
+        {
+          "tag": "gemma2:2b",
+          "name": "Gemma 2 (2B)",
+          "description": "Google's ultra-efficient 2B model. Fantastic reasoning for its size.",
+          "size": "1.6 GB"
+        },
+        {
+          "tag": "gemma2:9b",
+          "name": "Gemma 2 (9B)",
+          "description": "Google's 9B powerhouse. Heavy on memory but delivers incredible intelligence.",
+          "size": "5.5 GB"
+        },
+        {
+          "tag": "mistral:latest",
+          "name": "Mistral (7B)",
+          "description": "The classic 7B model from Mistral AI. Fast, uncensored, and highly reliable.",
+          "size": "4.1 GB"
+        }
+      ]
+    },
+    {
+      "name": "Coding & Development",
+      "models": [
+        {
+          "tag": "deepseek-coder-v2:latest",
+          "name": "DeepSeek Coder V2",
+          "description": "One of the best open-source coding models available. Exceptional at Python, JS, and web dev.",
+          "size": "8.9 GB"
+        },
+        {
+          "tag": "codellama:7b",
+          "name": "Code Llama (7B)",
+          "description": "Meta's Llama 2 tuned specifically for generating and discussing code.",
+          "size": "3.8 GB"
+        },
+        {
+          "tag": "qwen2.5-coder:1.5b",
+          "name": "Qwen 2.5 Coder (1.5B)",
+          "description": "Lightning fast coding assistant for lightweight autocomplete and quick scripts.",
+          "size": "1.1 GB"
+        },
+        {
+          "tag": "qwen2.5-coder:7b",
+          "name": "Qwen 2.5 Coder (7B)",
+          "description": "Alibaba's state-of-the-art 7B coding model. Consistently tops local coding benchmarks.",
+          "size": "4.5 GB"
+        }
+      ]
+    },
+    {
+      "name": "Math & Reasoning",
+      "models": [
+        {
+          "tag": "phi3.5:latest",
+          "name": "Phi-3.5 Mini (3.8B)",
+          "description": "Microsoft's specialized reasoning model. Extremely strong at math, logic puzzles, and structured data.",
+          "size": "2.2 GB"
+        },
+        {
+          "tag": "mathstral:latest",
+          "name": "Mathstral (7B)",
+          "description": "Mistral's model designed specifically for complex mathematical reasoning.",
+          "size": "4.1 GB"
+        }
+      ]
+    },
+    {
+      "name": "Embeddings & RAG",
+      "models": [
+        {
+          "tag": "nomic-embed-text:latest",
+          "name": "Nomic Embed Text",
+          "description": "Highly recommended for RAG. High-capacity embedding model with an 8192 context window.",
+          "size": "274 MB"
+        },
+        {
+          "tag": "mxbai-embed-large:latest",
+          "name": "MixedBread Embed",
+          "description": "State-of-the-art embedding model trained on a massive and diverse dataset.",
+          "size": "669 MB"
+        },
+        {
+          "tag": "all-minilm:latest",
+          "name": "All MiniLM",
+          "description": "Tiny, lightning-fast embedding model perfect for low-end hardware.",
+          "size": "45 MB"
+        }
+      ]
+    }
+  ]
+}
